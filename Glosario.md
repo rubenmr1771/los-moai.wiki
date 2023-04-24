@@ -86,7 +86,7 @@ PAAS
 
 
 ### :pushpin:R
-Route 53
+Route 53: es un servicio de DNS que permite a los usuarios registrar y administrar nombres de dominio AWS.
 
 ### :pushpin:S
 SAAS
