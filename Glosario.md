@@ -1,6 +1,6 @@
 # Glosario de los términos vistos hasta ahora
 
-### A
+### :pushpin: A
 Agile
 
 Ansible
