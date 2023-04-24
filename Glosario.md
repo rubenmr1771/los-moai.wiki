@@ -12,7 +12,7 @@
 - AWS Lambda: servicio de ejecución de scripts
 
 ### :pushpin:B
-
+- Backend
 
 ### :pushpin:C
 
@@ -33,7 +33,7 @@
 
 
 ### :pushpin:F
-
+- Frontend
 
 
 ### :pushpin:G
