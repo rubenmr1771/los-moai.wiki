@@ -1,39 +1,34 @@
 # Glosario de los términos vistos hasta ahora
-
-CIS
+Agile
 
 Ansible
 
-Agile
+AWS
 
-Scrum
-
-ITIL
+CIS
 
 CLOUD
 
-Nube pública
-
-Nube privada
-
-Nube híbrida
-
-
-
-AWS
-
-SAP
+DEVOPS
 
 GIT
 
-VCS
+ITIL
 
-DEVOPS
+KANBAN
+
+Nube híbrida
+
+Nube privada
+
+Nube pública
 
 OL
 
+SAP
+
+Scrum
+
 TL
 
-
-
-KANBAN
+VCS
