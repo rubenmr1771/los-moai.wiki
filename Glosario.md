@@ -86,12 +86,14 @@ PAAS
 
 
 ### :pushpin:R
-
+Route 53
 
 ### :pushpin:S
 SAAS
 
 SAP
+
+Serverless
 
 Scrum
 
