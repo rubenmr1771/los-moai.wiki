@@ -83,9 +83,9 @@
 
 
 ### :pushpin:O
-- OL
+- OL (Operation Leader)
 
-- On premise
+- On premise: se refiere a la utilización de servidores y entorno informático propios de la empresa.
 
 ### :pushpin:P
 - PAAS (Platform as a service)
