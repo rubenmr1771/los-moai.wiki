@@ -21,6 +21,8 @@ CLOUD
 
 DEVOPS
 
+DNS
+
 
 ### :pushpin:E
 
