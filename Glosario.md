@@ -61,32 +61,32 @@ KANBAN
 
 
 ### :pushpin:M
-
+- Microservicio
 
 
 ### :pushpin:N
-NAT
+- NAT
 
-Nube híbrida
+- Nube híbrida
 
-Nube privada
+- Nube privada
 
-Nube pública
+- Nube pública
 
 
 ### :pushpin:O
-OL
+- OL
 
-On premise
+- On premise
 
 ### :pushpin:P
-PAAS
+- PAAS
 
 ### :pushpin:Q
 
 
 ### :pushpin:R
-Route 53: es un servicio de DNS que permite a los usuarios registrar y administrar nombres de dominio AWS.
+- Route 53: es un servicio de DNS que permite a los usuarios registrar y administrar nombres de dominio AWS.
 
 ### :pushpin:S
 SAAS
