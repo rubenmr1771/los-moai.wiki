@@ -1,27 +1,29 @@
 # Glosario de los términos vistos hasta ahora
 
 ### :pushpin:A
-Agile
+- Agile
 
-Ansible
+- Amazon VPC (Virtual Private Cloud): servicio que permite a los usuarios crear una red virtual privada aislada en AWS. 
 
-AWS
+- Ansible
+
+- AWS
 
 ### :pushpin:B
 
 
 ### :pushpin:C
 
-CIS
+- CIS
 
-CLOUD
+- CLOUD
 
 
 ### :pushpin:D
 
-DEVOPS
+- DEVOPS
 
-DNS
+- DNS
 
 
 ### :pushpin:E
@@ -34,7 +36,7 @@ DNS
 
 ### :pushpin:G
 
-GIT
+- GIT
 
 
 ### :pushpin:H
@@ -43,9 +45,9 @@ GIT
 
 ### :pushpin:I
 
-ITIL
+- ITIL
 
-IAAS
+- IAAS
 
 
 ### :pushpin:J
@@ -53,7 +55,7 @@ IAAS
 
 
 ### :pushpin:K
-KANBAN
+- KANBAN
 
 
 ### :pushpin:L
@@ -89,23 +91,23 @@ KANBAN
 - Route 53: es un servicio de DNS que permite a los usuarios registrar y administrar nombres de dominio AWS.
 
 ### :pushpin:S
-SAAS
+- SAAS
 
-SAP
+- SAP
 
-Serverless
+- Serverless
 
-Scrum
+- Scrum
 
 ### :pushpin:T
-TL
+- TL (Team Leader)
 
 
 ### :pushpin:U
 
 
 ### :pushpin:V
-VCS
+- VCS
 
 ### :pushpin:W
 
