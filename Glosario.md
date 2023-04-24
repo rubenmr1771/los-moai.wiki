@@ -7,6 +7,8 @@
 
 - Ansible
 
+- ALB (Aplication Load Balancer)
+
 - AWS
 
 - AWS Lambda: servicio de ejecución de scripts
@@ -49,7 +51,7 @@
 
 - ITIL
 
-- IAAS
+- IAAS (Infrastructure as a service)
 
 
 ### :pushpin:J
@@ -84,7 +86,7 @@
 - On premise
 
 ### :pushpin:P
-- PAAS
+- PAAS (Platform as a service)
 
 ### :pushpin:Q
 
@@ -93,7 +95,7 @@
 - Route 53: es un servicio de DNS que permite a los usuarios registrar y administrar nombres de dominio AWS.
 
 ### :pushpin:S
-- SAAS
+- SAAS (Software as a service)
 
 - SAP
 
