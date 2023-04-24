@@ -9,6 +9,8 @@
 
 - AWS
 
+- AWS Lambda: servicio de ejecución de scripts
+
 ### :pushpin:B
 
 
