@@ -46,7 +46,7 @@
 
 
 ### :pushpin:H
-
+- HA (High Disponibility): Alta Disponibilidad
 
 
 ### :pushpin:I
@@ -73,13 +73,13 @@
 
 
 ### :pushpin:N
-- NAT
+- NAT: conversión de una IP pública a una IP privada.
 
 - Nube híbrida
 
-- Nube privada
+- Nube privada: entorno informático para una organización específica.
 
-- Nube pública
+- Nube pública: es un servicio en la nube que comparte servicios informáticos entre diferentes clientes, aunque los datos y las aplicaciones de cada cliente permanecen ocultos para los otros clientes de la nube.
 
 
 ### :pushpin:O
