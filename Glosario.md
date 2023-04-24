@@ -1,34 +1,35 @@
 # Glosario de los términos vistos hasta ahora
 
 ### :pushpin:A
-- ACL
-- Agile
+- ACL (lista de control de acceso): lista de reglas que permiten o deniegan el tráfico en una red.
+
+- Agile: metodología
 
 - Amazon VPC (Virtual Private Cloud): servicio que permite a los usuarios crear una red virtual privada aislada en AWS. 
 
-- Ansible
+- Ansible: herramienta de automatización.
 
 - ALB (Aplication Load Balancer)
 
-- AWS
+- AWS: proveedor de servicios en la nube.
 
-- AWS Lambda: servicio de ejecución de scripts
+- AWS Lambda: servicio de ejecución de scripts.
 
 ### :pushpin:B
-- Backend
+- Backend: se refiere a la estructuración del sitio y la programación de sus funcionalidades principales.
 
 ### :pushpin:C
 
 - CIS
 
-- CLOUD
+- CLOUD: servicios que nos ofrecen proveedores a través de internet.
 
 
 ### :pushpin:D
 
-- DEVOPS
+- DevOps: es un enfoque de la tecnología (o cultura) de la información que busca mejorar la colaboración y la comunicación entre el desarrollo de software y la operación de TI.
 
-- DNS
+- DNS (Domain Name System): tecnología basada en una base de datos que sirve para resolver nombres en las redes.
 
 
 ### :pushpin:E
@@ -36,12 +37,12 @@
 
 
 ### :pushpin:F
-- Frontend
+- Frontend: es todo con lo que el usuario se encuentra directamente en la web o aplicación
 
 
 ### :pushpin:G
 
-- GIT
+- GIT: sistema de control de versiones.
 
 
 ### :pushpin:H
@@ -50,9 +51,9 @@
 
 ### :pushpin:I
 
-- ITIL
+- ITIL: prácticas específicas para optimizar los procesos en busca de la máxima calidad
 
-- IAAS (Infrastructure as a service)
+- IAAS (infrastructure as a service)
 
 
 ### :pushpin:J
@@ -60,7 +61,7 @@
 
 
 ### :pushpin:K
-- KANBAN
+- KANBAN: método visual de gestión de proyectos que permite a los equipos visualizar sus flujos de trabajo y la carga de trabajo.
 
 
 ### :pushpin:L
@@ -68,7 +69,7 @@
 
 
 ### :pushpin:M
-- Microservicio
+- Microservicio: es un enfoque para desarrollar una aplicación software como una serie de pequeños servicios, cada uno ejecutándose de forma autónoma y comunicándose entre sí.
 
 
 ### :pushpin:N
@@ -98,11 +99,11 @@
 ### :pushpin:S
 - SAAS (Software as a service)
 
-- SAP
+- SAP: administrar de manera integrada las principales áreas de una gran empresa.
 
-- Serverless
+- Serverless: manera de crear y ejecutar aplicaciones y servicios sin tener que administrar infraestructura.
 
-- Scrum
+- Scrum: es una metodología para la gestión de proyectos complejos en los que se necesita obtener un resultado rápido en entornos muy cambiantes.
 
 ### :pushpin:T
 - TL (Team Leader)
@@ -112,7 +113,7 @@
 
 
 ### :pushpin:V
-- VCS
+- VCS (Version Control System): sistema para gestionar los cambios de un proyecto.
 
 ### :pushpin:W
 
