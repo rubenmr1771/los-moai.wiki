@@ -22,7 +22,7 @@
 
 - CIS
 
-- CLOUD: servicios que nos ofrecen proveedores a través de internet.
+- CLOUD: término utilizado para describir la infraestructura de Internet que permite a los usuarios acceder y almacenar información y aplicaciones en servidores remotos.
 
 
 ### :pushpin:D
