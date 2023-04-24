@@ -1,3 +1,3 @@
 Welcome to the los-moai wiki!
 
-:wrench: Página en construcción :wrench::hammer:
+:construction: Página en construcción :wrench::hammer:
