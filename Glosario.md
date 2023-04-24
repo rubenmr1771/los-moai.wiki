@@ -1,5 +1,7 @@
 # Glosario de los términos vistos hasta ahora
 
+CIS
+
 Ansible
 
 Agile
@@ -13,6 +15,10 @@ CLOUD
 Nube pública
 
 Nube privada
+
+Nube híbrida
+
+
 
 AWS
 
@@ -28,3 +34,6 @@ OL
 
 TL
 
+
+
+KANBAN
