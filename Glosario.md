@@ -8,9 +8,23 @@ Scrum
 
 ITIL
 
+CLOUD
+
 Nube pública
 
 Nube privada
 
 AWS
+
+SAP
+
+GIT
+
+VCS
+
+DEVOPS
+
+OL
+
+TL
 
