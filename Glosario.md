@@ -75,7 +75,7 @@
 ### :pushpin:N
 - NAT: conversión de una IP pública a una IP privada.
 
-- Nube híbrida
+- Nube híbrida: es un modelo de informática de nube que combina al menos una nube privada y al menos una nube pública, que interactúan para proporcionar un conjunto flexible de servicios informáticos de nube.
 
 - Nube privada: entorno informático para una organización específica.
 
