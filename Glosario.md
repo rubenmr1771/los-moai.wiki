@@ -7,61 +7,61 @@ Ansible
 
 AWS
 
-### B
+### :pushpin:B
 
 
-### C
+### :pushpin:C
 
 CIS
 
 CLOUD
 
 
-### D
+### :pushpin:D
 
 DEVOPS
 
 
-### E
+### :pushpin:E
 
 
 
-### F
+### :pushpin:F
 
 
 
-### G
+### :pushpin:G
 
 GIT
 
 
-### H
+### :pushpin:H
 
 
 
-### I
+### :pushpin:I
 
 ITIL
 
 
 
-### J
+### :pushpin:J
 
 
 
-### K
+### :pushpin:K
 KANBAN
 
 
-### L
+### :pushpin:L
 
 
 
-### M
+### :pushpin:M
 
 
 
-### N
+### :pushpin:N
 
 Nube híbrida
 
@@ -70,40 +70,40 @@ Nube privada
 Nube pública
 
 
-### O
+### :pushpin:O
 OL
 
-### P
+### :pushpin:P
 
 
-### Q
+### :pushpin:Q
 
 
-### R
+### :pushpin:R
 
 
-### S
+### :pushpin:S
 SAP
 
 Scrum
 
-### T
+### :pushpin:T
 TL
 
 
-### U
+### :pushpin:U
 
 
-### V
+### :pushpin:V
 VCS
 
-### W
+### :pushpin:W
 
 
-### X
+### :pushpin:X
 
 
-### Y
+### :pushpin:Y
 
 
-### Z
+### :pushpin:Z
