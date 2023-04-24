@@ -44,7 +44,7 @@ GIT
 ### :pushpin:I
 
 ITIL
-
+IAAS
 
 
 ### :pushpin:J
@@ -75,9 +75,10 @@ Nube pública
 
 ### :pushpin:O
 OL
+On premise
 
 ### :pushpin:P
-
+PAAS
 
 ### :pushpin:Q
 
@@ -86,6 +87,7 @@ OL
 
 
 ### :pushpin:S
+SAAS
 SAP
 
 Scrum
