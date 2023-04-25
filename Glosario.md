@@ -29,7 +29,7 @@
 
 - DevOps: es un enfoque de la tecnología (o cultura) de la información que busca mejorar la colaboración y la comunicación entre el desarrollo de software y la operación de TI.
 
-- DNS (Domain Name System): tecnología basada en una base de datos que sirve para resolver nombres en las redes.
+- DNS (Domain Name Server): tecnología basada en una base de datos que sirve para resolver nombres en las redes.
 
 
 ### :pushpin:E
