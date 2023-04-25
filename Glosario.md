@@ -3,7 +3,7 @@
 ### :pushpin:A
 - ACL (lista de control de acceso): lista de reglas que permiten o deniegan el tráfico en una red.
 
-- Agile: metodología
+- Agile: metodología para desarrollar proyectos que precisan de flexibilidad para adaptarse.
 
 - Amazon VPC (Virtual Private Cloud): servicio que permite a los usuarios crear una red virtual privada aislada en AWS. 
 
