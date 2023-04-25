@@ -71,6 +71,8 @@
 ### :pushpin:M
 - Microservicio: es un enfoque para desarrollar una aplicación software como una serie de pequeños servicios, cada uno ejecutándose de forma autónoma y comunicándose entre sí.
 
+- Middleware: software que se sitúa entre un sistema operativo y las aplicaciones que se ejecutan en él.
+
 
 ### :pushpin:N
 - NAT: conversión de una IP pública a una IP privada.
