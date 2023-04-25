@@ -105,6 +105,8 @@
 
 - Scrum: es una metodología para la gestión de proyectos complejos en los que se necesita obtener un resultado rápido en entornos muy cambiantes.
 
+- Soft skills (habilidades blandas):aptitudes no técnicas relacionadas a la manera en que trabajas.
+
 ### :pushpin:T
 - TL (Team Leader)
 
