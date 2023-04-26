@@ -36,7 +36,7 @@
 
 - DevOps: es un enfoque de la tecnología (o cultura) de la información que busca mejorar la colaboración y la comunicación entre el desarrollo de software y la operación de TI.
 
-- DNS (Domain Name System): tecnología basada en una base de datos que sirve para resolver nombres en las redes.
+- DNS (Domain Name Server): tecnología basada en una base de datos que sirve para resolver nombres en las redes.
 
 
 <a name="E"></a>
@@ -87,6 +87,8 @@
 ### :pushpin:M
 - Microservicio: es un enfoque para desarrollar una aplicación software como una serie de pequeños servicios, cada uno ejecutándose de forma autónoma y comunicándose entre sí.
 
+- Middleware: software que se sitúa entre un sistema operativo y las aplicaciones que se ejecutan en él.
+
 
 <a name="N"></a>
 ### :pushpin:N
@@ -126,6 +128,8 @@
 - Serverless: manera de crear y ejecutar aplicaciones y servicios sin tener que administrar infraestructura.
 
 - Scrum: es una metodología para la gestión de proyectos complejos en los que se necesita obtener un resultado rápido en entornos muy cambiantes.
+
+- Soft skills (habilidades blandas):aptitudes no técnicas relacionadas a la manera en que trabajas.
 
 <a name="T"></a>
 ### :pushpin:T
