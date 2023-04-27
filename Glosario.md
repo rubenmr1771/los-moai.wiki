@@ -36,7 +36,7 @@
 
 - DevOps: es un enfoque de la tecnología (o cultura) de la información que busca mejorar la colaboración y la comunicación entre el desarrollo de software y la operación de TI.
 
--DHCP (Dynamic Host configuration Protocol): este protocolo se encarga de asignar de manera dinámica y automática una dirección IP.
+- DHCP (Dynamic Host configuration Protocol): este protocolo se encarga de asignar de manera dinámica y automática una dirección IP.
 
 - DNS (Domain Name Server): tecnología basada en una base de datos que sirve para resolver nombres en las redes.
 
