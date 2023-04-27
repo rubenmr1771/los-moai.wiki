@@ -55,7 +55,7 @@
 
 <a name="G"></a>
 ### :pushpin:G
--GestioIP: software para gestionar redes y direcciones IP.
+- GestioIP: software para gestionar redes y direcciones IP.
 
 - GIT: sistema de control de versiones.
 
@@ -94,7 +94,7 @@
 
 <a name="M"></a>
 ### :pushpin:M
-Machine learning: disciplina del campo de la Inteligencia Artificial que, a través de algoritmos, dota a los ordenadores de la capacidad de identificar patrones en datos masivos y elaborar predicciones.
+- Machine learning: disciplina del campo de la Inteligencia Artificial que, a través de algoritmos, dota a los ordenadores de la capacidad de identificar patrones en datos masivos y elaborar predicciones.
 
 - Man in the middle: ataque informático en el que un tercero intercepta la comunicación entre dos partes, a menudo con el objetivo de robar información o manipular la comunicación.
 
