@@ -36,6 +36,8 @@
 
 - DevOps: es un enfoque de la tecnología (o cultura) de la información que busca mejorar la colaboración y la comunicación entre el desarrollo de software y la operación de TI.
 
+-DHCP (Dynamic Host configuration Protocol): este protocolo se encarga de asignar de manera dinámica y automática una dirección IP.
+
 - DNS (Domain Name Server): tecnología basada en una base de datos que sirve para resolver nombres en las redes.
 
 
@@ -46,18 +48,25 @@
 
 <a name="F"></a>
 ### :pushpin:F
-- Frontend: es todo con lo que el usuario se encuentra directamente en la web o aplicación
+- Firewall: sistema de seguridad que se utiliza para proteger una red de computadoras de amenazas externas. Puede bloquear el tráfico no autorizado y permitir el tráfico seguro.
+
+- Frontend: es todo con lo que el usuario se encuentra directamente en la web o aplicación.
 
 
 <a name="G"></a>
 ### :pushpin:G
+-GestioIP: software para gestionar redes y direcciones IP.
 
 - GIT: sistema de control de versiones.
+
+- GNS3 (Graphic Network Simulation o Simulación Gráfica de Redes): simulador gráfico de red que permite diseñar topologías de red complejas y poner en marcha simulaciones sobre ellas.
 
 
 <a name="H"></a>
 ### :pushpin:H
-- HA (High Disponibility): Alta Disponibilidad
+- HA (High Disponibility): Alta Disponibilidad.
+
+- HSRP: protocolo exclusivo de Cisco diseñado para permitir la conmutación por falla transparente de un dispositivo IPv4 de primer salto.
 
 
 <a name="I"></a>
@@ -85,14 +94,21 @@
 
 <a name="M"></a>
 ### :pushpin:M
+Machine learning: disciplina del campo de la Inteligencia Artificial que, a través de algoritmos, dota a los ordenadores de la capacidad de identificar patrones en datos masivos y elaborar predicciones.
+
+- Man in the middle: ataque informático en el que un tercero intercepta la comunicación entre dos partes, a menudo con el objetivo de robar información o manipular la comunicación.
+
 - Microservicio: es un enfoque para desarrollar una aplicación software como una serie de pequeños servicios, cada uno ejecutándose de forma autónoma y comunicándose entre sí.
 
 - Middleware: software que se sitúa entre un sistema operativo y las aplicaciones que se ejecutan en él.
 
+- MPLS (Multiprotocol Label Switching o conmutación de etiquetas multiprotocolo): técnica que unifica la transferencia de diferentes tipos de datos a través de una misma red, para superar las limitaciones de velocidad y mejorar el flujo de trabajo de Internet.
 
 <a name="N"></a>
 ### :pushpin:N
-- NAT: conversión de una IP pública a una IP privada.
+- NAC (network access control): revisa el tráfico de los equipos en base a una política.
+
+- NAT: conversión de una IP pública a una IP privada y viceversa.
 
 - Nube híbrida: es un modelo de informática de nube que combina al menos una nube privada y al menos una nube pública, que interactúan para proporcionar un conjunto flexible de servicios informáticos de nube.
 
@@ -111,6 +127,8 @@
 ### :pushpin:P
 - PAAS (Platform as a service)
 
+- Palo Alto: marca líder en la industria de seguridad en redes. Ofrece soluciones de firewall y seguridad para empresas y organizaciones. Sus soluciones son altamente escalables y personalizables.
+
 <a name="Q"></a>
 ### :pushpin:Q
 
@@ -125,6 +143,10 @@
 
 - SAP: administrar de manera integrada las principales áreas de una gran empresa.
 
+- SDN: Las redes definidas por software (SDN) representan un enfoque en el que las redes utilizan controladores basados en software o interfaces de programación de aplicaciones (API) para dirigir el tráfico en la red y comunicarse con la infraestructura de hardware subyacente.
+
+- Secure CRT: software cliente de terminal que se utiliza para conectarse de forma segura a servidores remotos a través de varios protocolos.
+
 - Serverless: manera de crear y ejecutar aplicaciones y servicios sin tener que administrar infraestructura.
 
 - Scrum: es una metodología para la gestión de proyectos complejos en los que se necesita obtener un resultado rápido en entornos muy cambiantes.
@@ -135,6 +157,7 @@
 ### :pushpin:T
 - TL (Team Leader)
 
+- Tcpdump: herramienta para línea de comandos cuya utilidad principal es analizar el tráfico que circula por la red.
 
 <a name="U"></a>
 ### :pushpin:U
@@ -144,9 +167,17 @@
 ### :pushpin:V
 - VCS (Version Control System): sistema para gestionar los cambios de un proyecto.
 
+- VLAN (Virtual Local Area Network): red virtual que se crea dentro de una red física. En lugar de tener todos los dispositivos conectados a una misma red, se pueden separar en diferentes VLANs según su función o ubicación. De esta manera, se puede controlar el tráfico de red y mantener la seguridad de la red.
+
+- VPN (Red Privada Virtual): conexión segura y encriptada entre dos redes diferentes a través de una red pública, como Internet. Permite a los usuarios conectarse a una red privada desde cualquier lugar del mundo, como si estuvieran físicamente en la ubicación de la red privada.
+
+- VTP (VLAN Trunk Protocol): reduce la administración en una red de switch. Al configurar una VLAN nueva en un servidor VTP, se distribuye la VLAN a través de todos los switches del dominio. Esto reduce la necesidad de configurar la misma VLAN en todas partes.
+
 <a name="W"></a>
 ### :pushpin:W
+- WAF (Web Application Firewall): protege de múltiples ataques al servidor de aplicaciones web en el backend.
 
+- Wireshark: es un analizador de paquetes de red, una utilidad que captura todo tipo de información que pasa a través de una conexión.
 
 <a name="X"></a>
 ### :pushpin:X
