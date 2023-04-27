@@ -9,6 +9,8 @@
 
 - Agile: metodología para desarrollar proyectos que precisan de flexibilidad para adaptarse.
 
+- Amazon RD (Amazon Relational Database Service): colección de servicios administrados que facilita las tareas de configuración, operación y escalado de una base de datos en la nube.
+
 - Amazon VPC (Virtual Private Cloud): servicio que permite a los usuarios crear una red virtual privada aislada en AWS. 
 
 - Ansible: herramienta de automatización.
