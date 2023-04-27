@@ -155,9 +155,11 @@
 
 <a name="T"></a>
 ### :pushpin:T
-- TL (Team Leader)
+- Terraform: herramienta de codificación declarativa que permite a los desarrolladores utilizar un lenguaje de configuración denominado HCL (HashiCorp Configuration Language) para describir la nube de "estado final" deseada o la infraestructura local para ejecutar una aplicación.
 
 - Tcpdump: herramienta para línea de comandos cuya utilidad principal es analizar el tráfico que circula por la red.
+
+- TL (Team Leader)
 
 <a name="U"></a>
 ### :pushpin:U
