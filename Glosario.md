@@ -114,6 +114,8 @@
 
 - NAT: conversión de una IP pública a una IP privada y viceversa.
 
+- Nodo: puntos de conexión físicos o virtuales que te permiten crear, enviar y recibir toda aquella información que manejas cuando haces una búsqueda en Internet.
+
 - Nube híbrida: es un modelo de informática de nube que combina al menos una nube privada y al menos una nube pública, que interactúan para proporcionar un conjunto flexible de servicios informáticos de nube.
 
 - Nube privada: entorno informático para una organización específica.
