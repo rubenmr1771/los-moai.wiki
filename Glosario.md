@@ -175,6 +175,8 @@
 
 - VLAN (Virtual Local Area Network): red virtual que se crea dentro de una red física. En lugar de tener todos los dispositivos conectados a una misma red, se pueden separar en diferentes VLANs según su función o ubicación. De esta manera, se puede controlar el tráfico de red y mantener la seguridad de la red.
 
+- VIP o VIPA (virtual IP)
+
 - VPN (Red Privada Virtual): conexión segura y encriptada entre dos redes diferentes a través de una red pública, como Internet. Permite a los usuarios conectarse a una red privada desde cualquier lugar del mundo, como si estuvieran físicamente en la ubicación de la red privada.
 
 - VTP (VLAN Trunk Protocol): reduce la administración en una red de switch. Al configurar una VLAN nueva en un servidor VTP, se distribuye la VLAN a través de todos los switches del dominio. Esto reduce la necesidad de configurar la misma VLAN en todas partes.
