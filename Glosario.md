@@ -27,8 +27,9 @@
 
 <a name="C"></a>
 ### :pushpin:C
-
 - CIS
+
+- Cluster: asociación de servidores.
 
 - CLOUD: término utilizado para describir la infraestructura de Internet que permite a los usuarios acceder y almacenar información y aplicaciones en servidores remotos.
 
