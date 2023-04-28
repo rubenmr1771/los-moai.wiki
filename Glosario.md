@@ -35,6 +35,7 @@
 
 <a name="D"></a>
 ### :pushpin:D
+- Datasource: función de texto que devuelve el nombre de aplicación, de base de datos o de tabla de alias de una cuadrícula.
 
 - DevOps: es un enfoque de la tecnología (o cultura) de la información que busca mejorar la colaboración y la comunicación entre el desarrollo de software y la operación de TI.
 
