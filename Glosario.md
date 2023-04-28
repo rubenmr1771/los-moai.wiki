@@ -159,7 +159,7 @@
 
 - Soft skills (habilidades blandas):aptitudes no técnicas relacionadas a la manera en que trabajas.
 
--SSL/TLS: certificado que permite establecer una conexión de red cifrada con otro sistema mediante el protocolo Secure Sockets Layer/Transport Layer Security.
+- SSL/TLS: certificado que permite establecer una conexión de red cifrada con otro sistema mediante el protocolo Secure Sockets Layer/Transport Layer Security.
 
 <a name="T"></a>
 ### :pushpin:T
