@@ -157,6 +157,8 @@
 
 - Soft skills (habilidades blandas):aptitudes no técnicas relacionadas a la manera en que trabajas.
 
+-SSL/TLS: certificado que permite establecer una conexión de red cifrada con otro sistema mediante el protocolo Secure Sockets Layer/Transport Layer Security.
+
 <a name="T"></a>
 ### :pushpin:T
 - Terraform: herramienta de codificación declarativa que permite a los desarrolladores utilizar un lenguaje de configuración denominado HCL (HashiCorp Configuration Language) para describir la nube de "estado final" deseada o la infraestructura local para ejecutar una aplicación.
