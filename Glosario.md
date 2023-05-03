@@ -40,6 +40,8 @@
 
 <a name="D"></a>
 ### :pushpin:D
+- Database: recopilación organizada de información o datos estructurados, que normalmente se almacena de forma electrónica en un sistema informático.
+
 - Datasource: función de texto que devuelve el nombre de aplicación, de base de datos o de tabla de alias de una cuadrícula.
 
 - DevOps: es un enfoque de la tecnología (o cultura) de la información que busca mejorar la colaboración y la comunicación entre el desarrollo de software y la operación de TI.
