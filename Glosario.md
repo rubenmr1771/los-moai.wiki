@@ -25,6 +25,8 @@
 ### :pushpin:B
 - Backend: se refiere a la estructuración del sitio y la programación de sus funcionalidades principales.
 
+- Backup: copia que se realiza frecuentemente a los datos, archivos o información CRITICA. El backup nos permite estar tranquilo que la información puede recuperarse en caso de que los equipos o las aplicaciones se dañen.
+
 <a name="C"></a>
 ### :pushpin:C
 - CIS
@@ -32,6 +34,8 @@
 - Cluster: asociación de servidores.
 
 - CLOUD: término utilizado para describir la infraestructura de Internet que permite a los usuarios acceder y almacenar información y aplicaciones en servidores remotos.
+
+- CPD (centro de procesamiento de datos): es la instalación que centraliza las operaciones y la infraestructura de TI de una organización, en la que se almacenan, procesan, tratan y difunden datos y aplicaciones.
 
 
 <a name="D"></a>
@@ -69,6 +73,8 @@
 <a name="H"></a>
 ### :pushpin:H
 - HA (High Disponibility): Alta Disponibilidad.
+
+- HBA (Hot Bus Adapter): tarjeta hardware que se instala en un equipo (servidor) normalente en el puerto SCSI y permite conectar mediante fibre channel (canal de fibra) el equipo con un sistema de almacenamiento en fibra (SAN).
 
 - HSRP: protocolo exclusivo de Cisco diseñado para permitir la conmutación por falla transparente de un dispositivo IPv4 de primer salto.
 
@@ -145,6 +151,8 @@
 
 <a name="S"></a>
 ### :pushpin:S
+- SAN (Storage Area Nertwork): red de dispositivos de almacenamiento a la que pueden acceder varios servidores u ordenadores y que proporciona un depósito de espacio de almacenamiento compartido.
+
 - SAAS (Software as a service)
 
 - SAP: administrar de manera integrada las principales áreas de una gran empresa.
