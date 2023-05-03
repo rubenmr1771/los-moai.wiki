@@ -147,6 +147,7 @@
 
 <a name="R"></a>
 ### :pushpin:R
+- ROI (Return On Investment - retorno de la inversión)
 - Route 53: es un servicio de DNS que permite a los usuarios registrar y administrar nombres de dominio AWS.
 
 <a name="S"></a>
