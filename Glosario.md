@@ -35,6 +35,8 @@
 
 - CLOUD: término utilizado para describir la infraestructura de Internet que permite a los usuarios acceder y almacenar información y aplicaciones en servidores remotos.
 
+- CDN (Content Delivery Network): es una red de servidores interconectados que acelera la carga de las páginas web para las aplicaciones que tienen un uso intensivo de datos. Cogen información de webs (cosas que tienen que estar expuestas a internet), las cachean y la distribuyen.
+
 - CPD (centro de procesamiento de datos): es la instalación que centraliza las operaciones y la infraestructura de TI de una organización, en la que se almacenan, procesan, tratan y difunden datos y aplicaciones.
 
 
@@ -119,6 +121,8 @@
 
 - MPLS (Multiprotocol Label Switching o conmutación de etiquetas multiprotocolo): técnica que unifica la transferencia de diferentes tipos de datos a través de una misma red, para superar las limitaciones de velocidad y mejorar el flujo de trabajo de Internet.
 
+- Microsoft Application Request Routing (ARR): extensión de IIS basada en los módulos en URL Rewrite, Web Farm Framework y External Cache, que permite ampliar las funcionalidades de nuestro IIS, convirtiéndolo en un elemento multipropósito.
+
 <a name="N"></a>
 ### :pushpin:N
 - NAC (network access control): revisa el tráfico de los equipos en base a una política.
@@ -170,6 +174,8 @@
 - Serverless: manera de crear y ejecutar aplicaciones y servicios sin tener que administrar infraestructura.
 
 - Scrum: es una metodología para la gestión de proyectos complejos en los que se necesita obtener un resultado rápido en entornos muy cambiantes.
+
+- SLA (Service Level Agreement): contrato que describe el nivel de servicio que un cliente espera de su proveedor.
 
 - Soft skills (habilidades blandas):aptitudes no técnicas relacionadas a la manera en que trabajas.
 
