@@ -48,6 +48,8 @@
 
 - DHCP (Dynamic Host configuration Protocol): este protocolo se encarga de asignar de manera dinámica y automática una dirección IP.
 
+- DMZ (zona desmilitarizada): zona que se encuentra entre la Internet pública y las redes privadas. Expone los servicios externos a redes no confiables y agrega una capa adicional de seguridad para proteger los datos confidenciales almacenados en redes internas, utilizando firewalls para filtrar el tráfico.
+
 - DNS (Domain Name Server): tecnología basada en una base de datos que sirve para resolver nombres en las redes.
 
 
@@ -102,6 +104,7 @@
 <a name="K"></a>
 ### :pushpin:L
 
+- LB (Load Balancer): tecnología diseñada para distribuir la carga de trabajo entre distintos servidores o aplicaciones.
 
 
 <a name="M"></a>
@@ -169,6 +172,8 @@
 - Scrum: es una metodología para la gestión de proyectos complejos en los que se necesita obtener un resultado rápido en entornos muy cambiantes.
 
 - Soft skills (habilidades blandas):aptitudes no técnicas relacionadas a la manera en que trabajas.
+
+- Software Appliance: pila de aplicaciones que contiene el sistema operativo, el software de aplicación y las dependencias necesarias, además de la configuración y los archivos de datos necesarios para el funcionamiento. Todo está preinstalado, preintegrado, y listo para funcionar.
 
 - SSL/TLS: certificado que permite establecer una conexión de red cifrada con otro sistema mediante el protocolo Secure Sockets Layer/Transport Layer Security.
 
