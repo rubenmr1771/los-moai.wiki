@@ -7,6 +7,8 @@
 ### :pushpin:A
 - ACL (lista de control de acceso): lista de reglas que permiten o deniegan el tráfico en una red.
 
+- AEM (Adobe Experience Manager): es el sistema líder de gestión de contenidos empresariales (ECMS) de Adobe. Permite nada menos que posibilidades de diseño casi ilimitadas para sitios web corporativos con requisitos complejos.
+
 - Agile: metodología para desarrollar proyectos que precisan de flexibilidad para adaptarse.
 
 - Amazon RD (Amazon Relational Database Service): colección de servicios administrados que facilita las tareas de configuración, operación y escalado de una base de datos en la nube.
@@ -36,6 +38,8 @@
 - CLOUD: término utilizado para describir la infraestructura de Internet que permite a los usuarios acceder y almacenar información y aplicaciones en servidores remotos.
 
 - CDN (Content Delivery Network): es una red de servidores interconectados que acelera la carga de las páginas web para las aplicaciones que tienen un uso intensivo de datos. Cogen información de webs (cosas que tienen que estar expuestas a internet), las cachean y la distribuyen.
+
+- Coveo: solución de software de indexación y búsqueda de sitios diseñada para las industrias de servicios empresariales, financiera, de alta tecnología, medios, manufactura y telecomunicaciones. Es una solución impulsada por IA que consolida los repositorios de detalles de forma segura alrededor de numerosas plataformas sociales, empresariales y basadas en la nube.
 
 - CPD (centro de procesamiento de datos): es la instalación que centraliza las operaciones y la infraestructura de TI de una organización, en la que se almacenan, procesan, tratan y difunden datos y aplicaciones.
 
