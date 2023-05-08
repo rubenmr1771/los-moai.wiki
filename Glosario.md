@@ -33,7 +33,7 @@
 ### :pushpin:C
 - CIS
 
--CI (Continuous Integration): práctica recomendada de DevOps y es la etapa del ciclo de vida de DevOps en que los desarrolladores registran el código en su repositorio de código compartido
+- CI (Continuous Integration): práctica recomendada de DevOps y es la etapa del ciclo de vida de DevOps en que los desarrolladores registran el código en su repositorio de código compartido
 
 - Cluster: asociación de servidores.
 
