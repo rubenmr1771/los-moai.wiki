@@ -33,9 +33,13 @@
 ### :pushpin:C
 - CIS
 
+-CI (Continuous Integration): práctica recomendada de DevOps y es la etapa del ciclo de vida de DevOps en que los desarrolladores registran el código en su repositorio de código compartido
+
 - Cluster: asociación de servidores.
 
 - CLOUD: término utilizado para describir la infraestructura de Internet que permite a los usuarios acceder y almacenar información y aplicaciones en servidores remotos.
+
+- CD (Continuous Distribution): proceso de automatizar la compilación, la prueba, la configuración y la implementación desde una compilación a un entorno de producción.
 
 - CDN (Content Delivery Network): es una red de servidores interconectados que acelera la carga de las páginas web para las aplicaciones que tienen un uso intensivo de datos. Cogen información de webs (cosas que tienen que estar expuestas a internet), las cachean y la distribuyen.
 
