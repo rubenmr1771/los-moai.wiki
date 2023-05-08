@@ -154,6 +154,8 @@
 
 - Palo Alto: marca líder en la industria de seguridad en redes. Ofrece soluciones de firewall y seguridad para empresas y organizaciones. Sus soluciones son altamente escalables y personalizables.
 
+- Pipeline: grupo de procesos automatizados que permite a los desarrolladores y los profesionales DevOps a, eficientemente, compilar, buildear y desplegar código a sus plataformas de producción.
+
 <a name="Q"></a>
 ### :pushpin:Q
 
