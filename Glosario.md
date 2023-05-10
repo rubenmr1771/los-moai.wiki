@@ -90,6 +90,8 @@
 
 - HBA (Hot Bus Adapter): tarjeta hardware que se instala en un equipo (servidor) normalente en el puerto SCSI y permite conectar mediante fibre channel (canal de fibra) el equipo con un sistema de almacenamiento en fibra (SAN).
 
+- HCL (Hardware Compatibility List - Lista de Compatibilidad Hardware).
+
 - HSRP: protocolo exclusivo de Cisco diseñado para permitir la conmutación por falla transparente de un dispositivo IPv4 de primer salto.
 
 
