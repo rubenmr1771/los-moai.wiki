@@ -31,7 +31,7 @@
 
 - Azure - Región: localización del centro de datos donde se alojan los servicios.
 
--Azure - Etiquetas(tags): elementos de metadatos que se aplican a los recursos de Azure que ayudan a identificar los recursos en función de la configuración que sean relevantes para su organización.
+- Azure - Etiquetas(tags): elementos de metadatos que se aplican a los recursos de Azure que ayudan a identificar los recursos en función de la configuración que sean relevantes para su organización.
 
 <a name="B"></a>
 ### :pushpin:B
