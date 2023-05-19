@@ -19,9 +19,19 @@
 
 - ALB (Aplication Load Balancer)
 
+- Automatización: consiste en usar la tecnología para realizar tareas con muy poca intervención humana. Se puede implementar en cualquier sector en el que se lleven a cabo tareas repetitivas.
+
 - AWS: proveedor de servicios en la nube.
 
 - AWS Lambda: servicio de ejecución de scripts.
+
+- Azure - Suscripciones: agrupación de recursos con un propietario asignado que es responsable de la facturación y de la administración de los permisos.
+
+- Azure - Grupo de recursos: Es un contenedor que almacena los recursos relacionados con una solución de Azure(Carpeta).
+
+- Azure - Región: localización del centro de datos donde se alojan los servicios.
+
+-Azure - Etiquetas(tags): elementos de metadatos que se aplican a los recursos de Azure que ayudan a identificar los recursos en función de la configuración que sean relevantes para su organización.
 
 <a name="B"></a>
 ### :pushpin:B
@@ -29,9 +39,11 @@
 
 - Backup: copia que se realiza frecuentemente a los datos, archivos o información CRITICA. El backup nos permite estar tranquilo que la información puede recuperarse en caso de que los equipos o las aplicaciones se dañen.
 
+- Bot: programa informático que realiza tareas automatizadas específicas y, generalmente, repetitivas en una red.
+
 <a name="C"></a>
 ### :pushpin:C
-- CIS
+- CIS (Cloud Infrastructure Services)
 
 - CI (Continuous Integration): práctica recomendada de DevOps y es la etapa del ciclo de vida de DevOps en que los desarrolladores registran el código en su repositorio de código compartido
 
@@ -46,6 +58,8 @@
 - Coveo: solución de software de indexación y búsqueda de sitios diseñada para las industrias de servicios empresariales, financiera, de alta tecnología, medios, manufactura y telecomunicaciones. Es una solución impulsada por IA que consolida los repositorios de detalles de forma segura alrededor de numerosas plataformas sociales, empresariales y basadas en la nube.
 
 - CPD (centro de procesamiento de datos): es la instalación que centraliza las operaciones y la infraestructura de TI de una organización, en la que se almacenan, procesan, tratan y difunden datos y aplicaciones.
+
+- CSE (Computational Science and Engineering - Ciencias de la Computación e Ingeniería):  es una disciplina que se enfoca en el diseño, la implementación y la aplicación de sistemas informáticos desde el nivel más bajo de hardware hasta el más alto nivel de software.
 
 
 <a name="D"></a>
@@ -73,6 +87,8 @@
 - Firewall: sistema de seguridad que se utiliza para proteger una red de computadoras de amenazas externas. Puede bloquear el tráfico no autorizado y permitir el tráfico seguro.
 
 - Frontend: es todo con lo que el usuario se encuentra directamente en la web o aplicación.
+
+- Full Stack Engineer (FSE): es la persona responsable de la creación y el mantenimiento de una aplicación web. Por este emotivo, es importante que el Full Stack tenga conocimientos de desarrollo Front-End y Back-End.
 
 
 <a name="G"></a>
@@ -118,6 +134,8 @@
 
 - LB (Load Balancer): tecnología diseñada para distribuir la carga de trabajo entre distintos servidores o aplicaciones.
 
+- Listener: es un proceso que se ejecuta en el servidor de la base de datos y que escucha las solicitudes de conexión de los clientes. Cuando un cliente desea conectarse a la base de datos, envía una solicitud al listener, que luego redirige la solicitud al servidor de la base de datos. El listener se configura mediante un archivo de configuración llamado listener.ora, que se encuentra en el directorio $oracle_home/network/admin.
+
 
 <a name="M"></a>
 ### :pushpin:M
@@ -162,6 +180,8 @@
 
 - Pipeline: grupo de procesos automatizados que permite a los desarrolladores y los profesionales DevOps a, eficientemente, compilar, buildear y desplegar código a sus plataformas de producción.
 
+- Profile: un profile en una base de datos Oracle es un conjunto de límites y características que se pueden aplicar a un usuario o a un grupo de usuarios. Estas características pueden incluir restricciones de tiempo de sesión, límites de recursos, restricciones de intentos de inicio de sesión fallidos y restricciones de contraseñas. El objetivo de un profile es proporcionar una capa adicional de seguridad y control de acceso en la base de datos. Al aplicar un profile a un usuario, se pueden limitar ciertas acciones y garantizar que los usuarios cumplan con ciertas políticas de seguridad y gestión de recursos.
+
 <a name="Q"></a>
 ### :pushpin:Q
 
@@ -189,6 +209,8 @@
 
 - SLA (Service Level Agreement): contrato que describe el nivel de servicio que un cliente espera de su proveedor.
 
+- SME: los SME o expertos en la materia son profesionales con un profundo conocimiento en un ámbito de competencia específico
+
 - Soft skills (habilidades blandas):aptitudes no técnicas relacionadas a la manera en que trabajas.
 
 - Software Appliance: pila de aplicaciones que contiene el sistema operativo, el software de aplicación y las dependencias necesarias, además de la configuración y los archivos de datos necesarios para el funcionamiento. Todo está preinstalado, preintegrado, y listo para funcionar.
@@ -197,6 +219,8 @@
 
 <a name="T"></a>
 ### :pushpin:T
+
+- Tablespace: es una estructura de almacenamiento lógica en una base de datos Oracle que se utiliza para almacenar y organizar datos. Cada tablespace consiste en uno o más archivos de datos y puede contener una o varias tablas. Los tablespaces permiten a los usuarios y aplicaciones separar y administrar los datos de manera más eficiente y pueden ser utilizados para fines de seguridad y recuperación de datos.
 - Terraform: herramienta de codificación declarativa que permite a los desarrolladores utilizar un lenguaje de configuración denominado HCL (HashiCorp Configuration Language) para describir la nube de "estado final" deseada o la infraestructura local para ejecutar una aplicación.
 
 - Tcpdump: herramienta para línea de comandos cuya utilidad principal es analizar el tráfico que circula por la red.
@@ -206,6 +230,7 @@
 <a name="U"></a>
 ### :pushpin:U
 
+- UPM (Unified Project Management)
 
 <a name="V"></a>
 ### :pushpin:V
@@ -223,7 +248,13 @@
 ### :pushpin:W
 - WAF (Web Application Firewall): protege de múltiples ataques al servidor de aplicaciones web en el backend.
 
+- Waterfall: enfoque secuencial, rígido (metodología).
+
+- Wintel: es un término de la jerga que hace referencia a una PC construida con un microprocesador Intel y un sistema operativo Microsoft.
+
 - Wireshark: es un analizador de paquetes de red, una utilidad que captura todo tipo de información que pasa a través de una conexión.
+
+- Workflow: automatización de las tareas de una empresa, de modo que quedan debidamente jerarquizadas, organizadas y automatizadas.
 
 <a name="X"></a>
 ### :pushpin:X
