@@ -101,11 +101,15 @@
 <a name="E"></a>
 ### :pushpin:E
 
-
+- Espionaje: entrar en un sistema informático ajeno con la intención de acceder a su información sensible para utilizarla posteriormente en perjuicio de la víctima y en beneficio de los autores.
 
 <a name="F"></a>
 ### :pushpin:F
 - Firewall: sistema de seguridad que se utiliza para proteger una red de computadoras de amenazas externas. Puede bloquear el tráfico no autorizado y permitir el tráfico seguro.
+
+- Framework core: es una tecnología de acceso a datos para . NET Core y . NET Framework. Es multiplataforma y de código abierto desarrollado por Microsoft con aportes de la comunidad.
+
+- Framework NIST: es un conjunto de pautas para mitigar los riesgos de ciberseguridad organizacional, publicado por el Instituto Nacional de Estándares y Tecnología de EE. UU. basado en estándares, pautas y prácticas existentes.
 
 - Frontend: es todo con lo que el usuario se encuentra directamente en la web o aplicación.
 
@@ -123,6 +127,11 @@
 
 <a name="H"></a>
 ### :pushpin:H
+
+- Hacker: persona con grandes conocimientos de informática que se dedica a detectar fallos de seguridad en sistemas informáticos. 
+
+- Hacktivismo: individuo que abusa de una red o una aplicación web con el fin de promover alguna causa social o política.
+
 - HA (High Disponibility): Alta Disponibilidad.
 
 - HBA (Hot Bus Adapter): tarjeta hardware que se instala en un equipo (servidor) normalente en el puerto SCSI y permite conectar mediante fibre channel (canal de fibra) el equipo con un sistema de almacenamiento en fibra (SAN).
@@ -135,7 +144,9 @@
 <a name="I"></a>
 ### :pushpin:I
 
-- ITIL: prácticas específicas para optimizar los procesos en busca de la máxima calidad
+- ITIL: prácticas
+
+- Insider:son personas que tienen acceso a sistemas dentro de empresas y utilizan sus permisos para alterar archivos o registros.  específicas para optimizar los procesos en busca de la máxima calidad
 
 - IAAS (infrastructure as a service)
 
@@ -154,6 +165,10 @@
 ### :pushpin:L
 
 - LB (Load Balancer): tecnología diseñada para distribuir la carga de trabajo entre distintos servidores o aplicaciones.
+
+- Ley de protección de datos: es una normativa que establece cómo se deben manejar y proteger los datos personales de los ciudadanos. Su objetivo es garantizar que las empresas y organizaciones que manejan dichos datos los protejan adecuadamente y los utilicen de manera responsable.
+
+- Ley de protección a infraestructuras críticas:  establece un marco para la identificación y protección de las infraestructuras críticas, así como la coordinación entre las agencias gubernamentales y el sector privado. También establece sanciones criminales para aquellos que intenten dañar o interrumpir las infraestructuras críticas.
 
 - Listener: es un proceso que se ejecuta en el servidor de la base de datos y que escucha las solicitudes de conexión de los clientes. Cuando un cliente desea conectarse a la base de datos, envía una solicitud al listener, que luego redirige la solicitud al servidor de la base de datos. El listener se configura mediante un archivo de configuración llamado listener.ora, que se encuentra en el directorio $oracle_home/network/admin.
 
@@ -179,6 +194,8 @@
 - NAT: conversión de una IP pública a una IP privada y viceversa.
 
 - Nodo: puntos de conexión físicos o virtuales que te permiten crear, enviar y recibir toda aquella información que manejas cuando haces una búsqueda en Internet.
+
+- Normativas ISO 27000: conjunto de estándares internacionales sobre la Seguridad de la Información.
 
 - Nube híbrida: es un modelo de informática de nube que combina al menos una nube privada y al menos una nube pública, que interactúan para proporcionar un conjunto flexible de servicios informáticos de nube.
 
@@ -241,6 +258,8 @@
 <a name="T"></a>
 ### :pushpin:T
 
+- Terrorismo: buscan causas miedo y caos, perturbando el buen funcionamiento de la sociedad y provocando disrupciones importantes en infraestructuras y sistemas clave.
+
 - Tablespace: es una estructura de almacenamiento lógica en una base de datos Oracle que se utiliza para almacenar y organizar datos. Cada tablespace consiste en uno o más archivos de datos y puede contener una o varias tablas. Los tablespaces permiten a los usuarios y aplicaciones separar y administrar los datos de manera más eficiente y pueden ser utilizados para fines de seguridad y recuperación de datos.
 - Terraform: herramienta de codificación declarativa que permite a los desarrolladores utilizar un lenguaje de configuración denominado HCL (HashiCorp Configuration Language) para describir la nube de "estado final" deseada o la infraestructura local para ejecutar una aplicación.
 
@@ -265,11 +284,19 @@
 
 - VTP (VLAN Trunk Protocol): reduce la administración en una red de switch. Al configurar una VLAN nueva en un servidor VTP, se distribuye la VLAN a través de todos los switches del dominio. Esto reduce la necesidad de configurar la misma VLAN en todas partes.
 
+- Vulnerabilidad: una vulnerabilidad es una debilidad o fallo en un sistema que puede ser explotado por un atacante para comprometer la seguridad del sistema. 
+
+- Vulnerabilidad CVE: es una identificación única para una vulnerabilidad de seguridad en un sistema operativo o en una aplicación que puede ser explotada por un atacante.
+
+- Vulnerabilidad CWE: es una lista de debilidades o vulnerabilidades comunes en el software. Está conformada por una serie de identificadores numéricos y descripciones detalladas que explican cómo se puede explotar la debilidad y cómo prevenirla. La lista es mantenida por el NIST y es utilizada por los profesionales de la seguridad informática para identificar y corregir vulnerabilidades en el software.
+
 <a name="W"></a>
 ### :pushpin:W
 - WAF (Web Application Firewall): protege de múltiples ataques al servidor de aplicaciones web en el backend.
 
 - Waterfall: enfoque secuencial, rígido (metodología).
+
+- Warfare: hace referencia al desplazamiento de un conflicto, que toma el ciberespacio y las tecnologías de comunicación e información como campo de operaciones.
 
 - Wintel: es un término de la jerga que hace referencia a una PC construida con un microprocesador Intel y un sistema operativo Microsoft.
 
