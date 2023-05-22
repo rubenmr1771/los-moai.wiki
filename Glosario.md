@@ -21,6 +21,8 @@
 
 - ALB (Aplication Load Balancer)
 
+- Arquitectura de seguridad: se ocupa de garantizar que los parámetros de seguridad IT estén establecidos y controlados. 
+
 - Automatización: consiste en usar la tecnología para realizar tareas con muy poca intervención humana. Se puede implementar en cualquier sector en el que se lleven a cabo tareas repetitivas.
 
 - AWS: proveedor de servicios en la nube.
@@ -41,13 +43,24 @@
 
 - Backup: copia que se realiza frecuentemente a los datos, archivos o información CRITICA. El backup nos permite estar tranquilo que la información puede recuperarse en caso de que los equipos o las aplicaciones se dañen.
 
+- Blue box: protege ante virus, malware y hackers a tiempo real.
+
 - Bot: programa informático que realiza tareas automatizadas específicas y, generalmente, repetitivas en una red.
+
+- Bug: es un problema en un programa de computador o sistema de software que desencadena un resultado indeseado.
 
 <a name="C"></a>
 ### :pushpin:C
+
+- CAPEC (Common Attack Pattern Enumeration and Classification): diccionario completo y una taxonomía de clasificación de los ataques conocidos que pueden utilizar los analistas, desarrolladores, probadores y educadores para avanzar en la comprensión de la comunidad y mejorar las defensas.
+
 - CIS (Cloud Infrastructure Services)
 
 - CI (Continuous Integration): práctica recomendada de DevOps y es la etapa del ciclo de vida de DevOps en que los desarrolladores registran el código en su repositorio de código compartido
+
+- Ciberinteligencia: es el área de inteligencia aplicada a la informática y el ciberespacio. Se dedica al estudio de las amenazas conocidas y a la recopilación y análisis de la información que permite adelantarse a próximas amenazas.
+
+- Ciberseguridad: es la práctica de proteger su información digital, dispositivos y activos. Esto incluye información personal, cuentas, archivos, fotos e incluso el dinero.
 
 - Cluster: asociación de servidores.
 
@@ -63,12 +76,18 @@
 
 - CSE (Computational Science and Engineering - Ciencias de la Computación e Ingeniería):  es una disciplina que se enfoca en el diseño, la implementación y la aplicación de sistemas informáticos desde el nivel más bajo de hardware hasta el más alto nivel de software.
 
+- Criminales: aplica dichas herramientas y técnicas para beneficio personal, robo, fraude, extorsión o cualquier otra actividad maliciosa que perjudica los intereses del dueño de la tecnología bajo ataque.
+
+- Cyber Defense Centers(SOC): es una central de seguridad informática que previene, monitorea y controla la seguridad en las redes y en Internet.
+
 
 <a name="D"></a>
 ### :pushpin:D
 - Database: recopilación organizada de información o datos estructurados, que normalmente se almacena de forma electrónica en un sistema informático.
 
 - Datasource: función de texto que devuelve el nombre de aplicación, de base de datos o de tabla de alias de una cuadrícula.
+
+- Deception: es una categoría de defensas de ciberseguridad sencillo y seguro que localizan amenazas anticipadamente con bajos falsos positivos y un impacto mínimo en el rendimiento de la red. 
 
 - DevOps: es un enfoque de la tecnología (o cultura) de la información que busca mejorar la colaboración y la comunicación entre el desarrollo de software y la operación de TI.
 
