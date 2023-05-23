@@ -326,5 +326,8 @@
 <p><b>Git add *.txt</b>: Añadimos todos los archivos con una extensión específica.</p><br>
 <p><b>Git add docs/*.txt</b>: Añadimos todos los archivos dentro de un directorio con una extensión específica.</p><br>
 <p><b>Git add docs/</b>: Añadimos todos los archivos dentro de un directorio.</p><br>
+<p><b>Git commit -am "mensaje del commit"</b>: Agregar y cargar en el HEAD los cambios realizados.</p><br>
+<p><b>Git commit -a</b>: Muestra los conflictos.</p><br>
+<p><br>
 
 
