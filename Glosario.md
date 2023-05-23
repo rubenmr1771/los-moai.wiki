@@ -315,4 +315,4 @@
 <a name="Z"></a>
 ### :pushpin:Z
 
-<h1><center>Comandos de Git</center></h1>
+<h1><center>Comandos de Git</h1>
