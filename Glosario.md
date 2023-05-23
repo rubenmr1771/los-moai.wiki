@@ -389,6 +389,14 @@ Eliminar o revertir confirmaciones que ya no son necesarias.
 <p><b>Git lgc</b>: Muestra el log en formato gráfico con colores.</p><br>
 <p><b>Git lgb</b>: Muestra el log en formato gráfico con colores y ramas.</p><br>
 <p><b>Git pusho</b>: Hacer un push de master a origin.</p><br>
+<p><b>Git config --global unset alias.(abreviatura del alias)</b>: Para borrar un alias.</p><br>
+<p><b>Git commit -am "mensaje del commit"</b>: Añadir una modificación y hacer un commit.</p><br>
+<p><b>Git commit --amend -m "mensaje del commit"</b>: Para arreglar algo mal escrito en el último commit.</p><br>
+<p><b>Git tag (nombre del tag)</b>: Crear un tag.</p><br>
+<p><b>Git tag -d (nombre del tag)</b>: Borrar el tag.</p><br>
+<p><b>Git tag -a (nombre del tag) (número del hash) -m "mensaje del commit"</b>: Ponerle un tag a un commit anterior.</p><br>
+<p><b>Git show (nombre del tag)</b>: Para ver más información de un "tag" específico.</p><br>
+ 
 
 
 
