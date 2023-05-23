@@ -328,6 +328,12 @@
 <p><b>Git add docs/</b>: Añadimos todos los archivos dentro de un directorio.</p><br>
 <p><b>Git commit -am "mensaje del commit"</b>: Agregar y cargar en el HEAD los cambios realizados.</p><br>
 <p><b>Git commit -a</b>: Muestra los conflictos.</p><br>
-<p><br>
+<p><b>Git push --tag</b>: Subimos un tag.</p><br>
+<p><b>Git log</b>: Muestra los logs de los commits.</p><br>
+<p><b>Git log --oneline --stat</b>: Muestra los cambios en los commits.</p><br>
+<p><b>Git log --oneline --graph</b>: Muestra gráficos de los commits.</p><br>
+<p><b>Git diff</b>: Muestra los cambios realizados a un archivo.</p><br>
+<p><b<Git reset HEAD (archivo)</b>: Saca un archivo del commit.</p><br>
+
 
 
