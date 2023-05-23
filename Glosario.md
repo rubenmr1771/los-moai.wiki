@@ -364,7 +364,31 @@ Eliminar o revertir confirmaciones que ya no son necesarias.
 <p><b>Git rebase --skip</b>: Omite el conflicto y sigue su camino.</p><br>
 <p><b>Git rebase --abort</b>: Devuelve todo al principio del rebase.</p><br>
 <p><b>Git checkout -b (nombre de la rama)</b>: Crear la rama y moverse a ella al mismo tiempo.</p><br>
-<p><b>
+<p><b>Git checkout --(file)</b>: Quita del HEAD un archivo y le pone el estado de no trabajado.</p><br>
+<p><b>Git status</b>: Lista un estado actual del repositorio con lista de archivos modificados o agregados.</p><br>
+<p><b>Git branch -a</b>: Enumera todas las ramas del repositorio local.</p><br>
+<p><b>Git pull origin (nombre de la rama)</b>: Busca los cambios nuevos y actualiza el repositorio.</p><br>
+<p><b>Git checkout (nombre de la rama)</b>: Cambiar de rama.</p><br>
+<p><b>Git merge (nombre de la rama)</b>: Une el branch actual con el especificado.</p><br>
+<p><b>Git rm</b>: Borrar un archivo del repositorio.</p><br>
+<p><b>Git fetch</b>: Verifica cambios en el repositorio online con el local.</p><br>
+<p><b>Git remote add upstream (URL)</b>: Descargar remote de un fork.</p><br>
+<p><b>Git fetch upstream</b>: Merge con master de un fork</p><br>
+<p><b>Git checkout --.</b>: Reconstruir el trabajo como estaba antes.también reconstruye los directorios borrados por error a los que se les está dando seguimiento.</p><br>
+<p><b>Git branch -m master main</b>: Cambiar el nombre de la rama "master" a "main".</p><br>
+<p><b>Git add *.html</b>: Pra juntar todos los cambios hechos en los archivos "html".</p><br>
+<p><b>Git (nombre de la carpeta)/*.(extensión)</b>: Añadir los archivos de una extensión determinada dentro de una carpeta.</p><br>
+<p><b>Git add (nombre de la carpeta)</b>: Añadir todo lo que está dentro de una carpeta.</p><br>
+<p><b>Git status --short</b>: Para ver solo las modificaciones.</p><br>
+<p><b>Git config --global alias.(alias) (comando al que queremos crear el alias)</b>: Para crear un alias</p><br>
+<p><b>Git alias</b>: Muestra los alias.</p><br>
+<p><b>Git lost</b>: Muestra todos los objetos que se han 'perdido'.</p><br>
+<p><b>Git broken</b>: Muestra todos los objetos que se han 'soltado' y no son alcanzables.</p><br>
+<p><b>Git last</b>: Mostrar el último commit.</p><br>
+<p><b>Git lg</b>: Muestra el log en formato gráfico.</p><br>
+<p><b>Git lgc</b>: Muestra el log en formato gráfico con colores.</p><br>
+<p><b>Git lgb</b>: Muestra el log en formato gráfico con colores y ramas.</p><br>
+<p><b>Git pusho</b>: Hacer un push de master a origin.</p><br>
 
 
 
