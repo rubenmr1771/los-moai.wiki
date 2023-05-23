@@ -316,3 +316,4 @@
 ### :pushpin:Z
 
 <h1><center>Comandos de Git</center></h1>
+<p><b>Git init</b>: Iniciamos GIT en la carpeta donde está el proyecto</p><br>
