@@ -316,4 +316,9 @@
 ### :pushpin:Z
 
 <h1><center>Comandos de Git</center></h1>
-<p><b>Git init</b>: Iniciamos GIT en la carpeta donde está el proyecto</p><br>
+<p><b>Git init</b>: Iniciamos GIT en la carpeta donde está el proyecto.</p><br>
+<p><b>Git clone (URL)</b>: Clonamos el repositorio de GITHUB.</p><br>
+<p><b>Git add .</b>: Añadimos todos los archivos para el commit.</p><br>
+<p><b>Git commit -m "mensaje del commit"</b>: Hacemos un commit</p><br>
+<p><b>Git push (origin master)</b>: Subimos al repositorio</p><br>
+
