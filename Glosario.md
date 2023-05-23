@@ -396,6 +396,7 @@ Eliminar o revertir confirmaciones que ya no son necesarias.
 <p><b>Git tag -d (nombre del tag)</b>: Borrar el tag.</p><br>
 <p><b>Git tag -a (nombre del tag) (número del hash) -m "mensaje del commit"</b>: Ponerle un tag a un commit anterior.</p><br>
 <p><b>Git show (nombre del tag)</b>: Para ver más información de un "tag" específico.</p><br>
+
  
 
 
