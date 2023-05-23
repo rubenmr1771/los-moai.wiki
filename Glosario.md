@@ -333,7 +333,28 @@
 <p><b>Git log --oneline --stat</b>: Muestra los cambios en los commits.</p><br>
 <p><b>Git log --oneline --graph</b>: Muestra gráficos de los commits.</p><br>
 <p><b>Git diff</b>: Muestra los cambios realizados a un archivo.</p><br>
-<p><b<Git reset HEAD (archivo)</b>: Saca un archivo del commit.</p><br>
+<p><b>Git reset HEAD (archivo)</b>: Saca un archivo del commit.</p><br>
+<p><b>Git reset --soft HEAD^</b>: Devuelve el último commit que se hizo y pone los cambios en staging.</p><br>
+<p><b>Git reset --hard HEAD^</b>: Devuelve el último commit y todos los cambios.</p><br>
+<p><b>Git reset --hard HEAD^^</b> Devuelve los 2 últimos commits y todos los cambios.</p><br>
+<p><b>Git remote add (origin URL)</b>: Agregar repositorio remoto</p><br>
+<p><b>Git remote set-url (origin URL).</b>: Cambiar de remoto.</p><br>
+<p><b>Git remote -v</b>: Remover repositorios.</p><br>
+<p><b>Git remote show origin</b>: Muestra los branches remotos.</p><br>
+<p><b>Git branch (nombre de la rama)</b>: Crea un branch (rama).</p><br>
+<p><b>Git branch</b>: Lista los branches.</p><br>
+<p><b>Git branch -d (nombre de la rama)</b>: Elimina el branch y lo une al master.</p><br>
+<p><b>Git branch -D</b>: Elimina el branch sin preguntar.</p><br>
+<p><b>Git tag</b>: Muestar una lista de todos los tag.</p><br>
+<p><b>Git tag -a (versión) -m "nombre de la versión"</b>: Crea un nuevo tag.</p><br>
+<h1><center>Comando rebase</center></h1>
+<p>Con el comando rebase se puede cambiar facilmente una serie de confirmaciones, modificando el historial de tu repositorio.<br>
+Editar mensajes de confirmación previos.<br>
+Combinar varias confirmaciones en una.<br>
+
+
+<p><b>Git rebase</b>: Une el branch actual con el master, esto no se puede ver como un merge.</p><br>
+<p><b>Git 
 
 
 
