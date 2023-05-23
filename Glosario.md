@@ -320,5 +320,10 @@
 <p><b>Git clone (URL)</b>: Clonamos el repositorio de GITHUB.</p><br>
 <p><b>Git add .</b>: Añadimos todos los archivos para el commit.</p><br>
 <p><b>Git commit -m "mensaje del commit"</b>: Hacemos un commit</p><br>
-<p><b>Git push (origin master)</b>: Subimos al repositorio</p><br>
+<p><b>Git push (origin master)</b>: Subimos al repositorio.</p><br>
+<p><b>Git add (archivo)</b>: Añadimos el archivo para el commit.</p><br>
+<p><b>Git add --all</b>: Añadimos todos los archivos para el commit omitiendo los nuevos.</p><br>
+<p><b<Git add *.txt</b>: Añadimos todos los archivos con una extensión específica.</p><br>
+<p><b>Git add docs/*.txt</b>: Añadimos todos los archivos dentro de un directorio con una extensión específica.</p><br>
+
 
