@@ -103,6 +103,8 @@
 
 - Espionaje: entrar en un sistema informático ajeno con la intención de acceder a su información sensible para utilizarla posteriormente en perjuicio de la víctima y en beneficio de los autores.
 
+- Expresión regular: cadena de caracteres que es utilizada para describir o encontrar patrones dentro de otros strings, en base al uso de delimitadores y ciertas reglas de sintaxis.
+
 <a name="F"></a>
 ### :pushpin:F
 - Firewall: sistema de seguridad que se utiliza para proteger una red de computadoras de amenazas externas. Puede bloquear el tráfico no autorizado y permitir el tráfico seguro.
