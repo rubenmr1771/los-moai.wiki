@@ -241,6 +241,8 @@
 
 - Secure CRT: software cliente de terminal que se utiliza para conectarse de forma segura a servidores remotos a través de varios protocolos.
 
+- SEO (Search Engine Optimization - Optimización para motores de búsqueda)
+
 - Serverless: manera de crear y ejecutar aplicaciones y servicios sin tener que administrar infraestructura.
 
 - Scrum: es una metodología para la gestión de proyectos complejos en los que se necesita obtener un resultado rápido en entornos muy cambiantes.
