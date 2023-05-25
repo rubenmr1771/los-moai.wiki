@@ -413,7 +413,23 @@ Eliminar o revertir confirmaciones que ya no son necesarias.
 <p><b>Git stash pop "nombre del stash"</b>: Para aplicar los cambios en un stash específico.</p><br>
 <p><b>Git stash list --stat</b>: Para ver aun más información de los stash.</p><br>
 <h1><center>Comandos Terraform</center></h1>
-<p><b>Terraform help</b>: Pedir ayuda sobre los comandos.
+<p><b>Terraform help</b>: Pedir ayuda sobre los comandos.</p><br>
+<p><b>Terraform (comando) help</b>: Pedir ayuda sobre un comando en concreto.</p><br>
+<p><b>Terraform -version</b>: Mostrar la versión de Terraform</p><br>
+<p><b>Terraform init</b>: Inicialización del directorio de trabajo.</p><br>
+<p><b>Terraform init -get-plugins=false</b>: Inicializa el directorio y descarga los proveedores.</p><br>
+<p><b>Terraform init -verify-plugins=false</b>: Inicializa el directorio pero no descarga los proveedores.</p><br>
+<h2><center>Comandos Get</center></h2>
+<p><b>Terraform get</b>: Descarga y actualiza los módulos mencionados en el módulo raiz</p><br>
+<p><b>Terraform get -update =true</b>: Los módulos ya descargados se comprobarán en busca de actualizaciones y se actualizarán.</p><br>
+<h2><center>Comandos de aprovisionamiento de infraestructura</center></h2>
+<p><b>Terraform plan</b>: Crea un plan de ejecución</p><br>
+<p><b>Terraform plan -destroy</b>: Muestra un plan de destrucción</p><br>
+<p><b>Terraform apply</b>: Ejecuta los cambios en el entorno real.</p><br>
+<p><b>Terraform apply -target</b>: Aplica/despliega los cambios sólo en el recurso objetivo</p><br>
+<p><b>Terraform destroy -target</b>: Destruye sólo el recurso objetivo y sus dependencias.</p><br>
+<p><b>Terraform refresh</b>: Reconcilia el estado del archivo de estado terraform con los recursos del mundo real</p><br>
+
 
  
 
