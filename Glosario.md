@@ -401,7 +401,19 @@ Eliminar o revertir confirmaciones que ya no son necesarias.
 <p><b>Git tag -a (nombre del tag) (número del hash) -m "mensaje del commit"</b>: Ponerle un tag a un commit anterior.</p><br>
 <p><b>Git show (nombre del tag)</b>: Para ver más información de un "tag" específico.</p><br>
 <h2><center>Comando stash</center></h2>
-<p><b>
+<p>El comando "stash" se puede usar sin necesidad de crear una rama o hacer un commit. Almacena temporalmente los cambios que hayas hecho en tu código y que no has hecho commit para que puedas trabajar en otra cosa.</p><br>
+<p><b>Git stash </b>: Guarda los cambios temporalmente en memoria cuando no quieres hacer un commit aun.</p><br>
+<p><b>Git stash save "mensaje"</b>: Guarda un stash con mensaje.</p><br>
+<p><b>Git stash list</b>: Muestra  la lista de cambios temporales.</p><br>
+<p><b>Git stash pop</b>: Trae de vuelta los cambios que habíamos guardado en el último stash.</p><br>
+<p><b>Git stash apply stash@{n}</b>: Trae el stash que necesites con indicar su número dentro de las llaves.</p><br>
+<p><b>Git stash drop (nombre del stash)</b>: borra el último stash.</p><br>
+<p><b>Git stash clear</b>: Borra todos los stash.</p><br>
+<p<<b>Git stash show -p "nombre del stash"</b>: Para ver que cambios hay en un stash.</p><br>
+<p><b>Git stash pop "nombre del stash"</b>: Para aplicar los cambios en un stash específico.</p><br>
+<p><b>Git stash list --stat</b>: Para ver aun más información de los stash.</p><br>
+<h1><center>Comandos Terraform</center></h1>
+<p><b>Terraform help</b>: Pedir ayuda sobre los comandos.
 
  
 
