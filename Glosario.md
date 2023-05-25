@@ -409,7 +409,7 @@ Eliminar o revertir confirmaciones que ya no son necesarias.
 <p><b>Git stash apply stash@{n}</b>: Trae el stash que necesites con indicar su número dentro de las llaves.</p><br>
 <p><b>Git stash drop (nombre del stash)</b>: borra el último stash.</p><br>
 <p><b>Git stash clear</b>: Borra todos los stash.</p><br>
-<p<<b>Git stash show -p "nombre del stash"</b>: Para ver que cambios hay en un stash.</p><br>
+<p><b>Git stash show -p "nombre del stash"</b>: Para ver que cambios hay en un stash.</p><br>
 <p><b>Git stash pop "nombre del stash"</b>: Para aplicar los cambios en un stash específico.</p><br>
 <p><b>Git stash list --stat</b>: Para ver aun más información de los stash.</p><br>
 <h1><center>Comandos Terraform</center></h1>
