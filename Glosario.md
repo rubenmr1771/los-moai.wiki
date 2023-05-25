@@ -428,7 +428,24 @@ Eliminar o revertir confirmaciones que ya no son necesarias.
 <p><b>Terraform apply</b>: Ejecuta los cambios en el entorno real.</p><br>
 <p><b>Terraform apply -target</b>: Aplica/despliega los cambios sólo en el recurso objetivo</p><br>
 <p><b>Terraform destroy -target</b>: Destruye sólo el recurso objetivo y sus dependencias.</p><br>
-<p><b>Terraform refresh</b>: Reconcilia el estado del archivo de estado terraform con los recursos del mundo real</p><br>
+<p><b>Terraform refresh</b>: Reconcilia el estado del archivo de estado terraform con los recursos del mundo real.</p><br>
+<p><b>Terraform providers</b>: Obtiene información de los proveedores usando la configuración actual.</p>>br>
+<h2><center>Comandos de Workspaces</center></h2>
+<p><b>Terraform workspaces new</b>: Crea un nuevo espcio de trabajo y lo selcciona.</p><br>
+<p><b>Terraform workspaces select</b>: Selecciona un espacio de trabajo existente.</p><br>
+<p><b>Terraform workspaces list</b>: Lista los espacios de trabajo existentes.</p><br>
+<p><b>Terraform workspaces show</b>: Muestra el nombre del espacio de trabajo actual.</p><br>
+<p><b>Terraform workspaces delete</b>: Elimina un espacio de trabajo vacio.</p><br>
+<h2><center>Comandos de formato y validación</center></h2>
+<p><b>Terraform fmt</b>: Código de formato según la norma canóniga HCL.</p><br>
+<p><b>Terraform validate</b>: Valida la sintaxis de los archivos de configuración.</p><br>
+<h2><center>Comandos de inspección de infraestructura</center>.</h2>
+<p><b>Terraform graph</b>: Crea un gráfico de recursos que enumera todos los recursos de la configuración y sus dependencias.</p><br>
+<p><b>Terraform output</b>: Enumera todas las salidas del módulo raiz.</p><br>
+<p><b>Terraform output instance_public_ip</b>: Lista solo la salida especificada.</p><br>
+<p><b>Terraform output -json</b>: Lista todas las salidas en formato JSON.</p><br>
+<p><b>Terraform show</b>: Proporciona una salida legible para las personas a partir de un archivo de estado o de plan.</p><br>
+
 
 
  
