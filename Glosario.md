@@ -351,7 +351,7 @@
 <p><b>Git branch -D</b>: Elimina el branch sin preguntar.</p><br>
 <p><b>Git tag</b>: Muestar una lista de todos los tag.</p><br>
 <p><b>Git tag -a (versión) -m "nombre de la versión"</b>: Crea un nuevo tag.</p><br>
-<h1><center>Comando rebase</center></h1>
+<h2><center>Comando rebase</center></h2>
 <p>Con el comando rebase se puede cambiar facilmente una serie de confirmaciones, modificando el historial de tu repositorio.<br>
 Editar mensajes de confirmación previos.<br>
 Combinar varias confirmaciones en una.<br>
@@ -400,6 +400,8 @@ Eliminar o revertir confirmaciones que ya no son necesarias.
 <p><b>Git tag -d (nombre del tag)</b>: Borrar el tag.</p><br>
 <p><b>Git tag -a (nombre del tag) (número del hash) -m "mensaje del commit"</b>: Ponerle un tag a un commit anterior.</p><br>
 <p><b>Git show (nombre del tag)</b>: Para ver más información de un "tag" específico.</p><br>
+<h2><center>Comando stash</center></h2>
+<p><b>
 
  
 
