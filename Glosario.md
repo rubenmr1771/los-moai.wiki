@@ -445,6 +445,23 @@ Eliminar o revertir confirmaciones que ya no son necesarias.
 <p><b>Terraform output instance_public_ip</b>: Lista solo la salida especificada.</p><br>
 <p><b>Terraform output -json</b>: Lista todas las salidas en formato JSON.</p><br>
 <p><b>Terraform show</b>: Proporciona una salida legible para las personas a partir de un archivo de estado o de plan.</p><br>
+<h2><center>Comandos de importación</center></h2>
+<p><b>Terraformimport aws_instance.foo i-abed1234</b>: Importa una instancia de AWS i-abed1234 en el recurso AWS_instance llamado foo.</p><br>
+<h2><center>Comandos de manipulación de estado</center></h2>
+<p><b>Terraform state list</b>: Lista todos los recursos en el archivo de estado.</p><br>
+<p><b>Terraform state list aws_instance.my_ec2</b>: Sólo lista el recurso con el nombre dado.</p><br>
+<p><b>Terraform state mv</b>: Mueve un elemento en el archivo de estado.</p><br>
+<p><b>Terraform state rm</b>: Elimina elementos del archivo de estado.</p><br>
+<p><b>Terraform state pull</b>: Extrae del estado actual y lo envía a stdout.</p><br>
+<p><b>Terraform state push</b>: Actualiza el estadio remoto desde un archivo de estadolocal.</p><br>
+<p><b>Terraform state show aws_instance.my_ec2</b>: Muestra los atributos de un solo recurso.</p><br>
+<h2><center>Comandos misceláneos</center></h2>
+<p><b>Echo "1+5" | terraform console</b>: Muestra el resultado esperado de una expresión como salida.</p><br>
+<p><b>Terraform taint aws_instance.my_ec2</b>: Marca un recurso gestionado por Terraform como contaminado, lo que obliga a destruirlo y volver a crearlo en la siguiente aplicación.</p><br>
+<p><b>Terraform untaint aws_instance.my_ec2</b>: Desmarca un recurso gestionado por Terraform como contaminado.</p><br>
+<p><b>Terraform force-unlock LOCK_ID</b>: Elimina el bloqueo del estado de la configuración actual.</p><br>
+<p><b>Terraform login</b>: Obtiene y guarda un token de API para Terraform Cloud.</p><br>
+<p><b>Terraform logout</b>: Elimina las credenciales almacenadas por Terraform login.</p><br>
 
 
 
