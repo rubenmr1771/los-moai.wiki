@@ -367,6 +367,7 @@ Eliminar o revertir confirmaciones que ya no son necesarias.
 <p><b>Git rebase --continue</b>: Cuando resolvemos los conflictos "--continue" contiúa la secuencia del rebase donde se pausó.</p><br>
 <p><b>Git rebase --skip</b>: Omite el conflicto y sigue su camino.</p><br>
 <p><b>Git rebase --abort</b>: Devuelve todo al principio del rebase.</p><br>
+<h2><center>Comandos Git</center></h2>
 <p><b>Git checkout -b (nombre de la rama)</b>: Crear la rama y moverse a ella al mismo tiempo.</p><br>
 <p><b>Git checkout --(file)</b>: Quita del HEAD un archivo y le pone el estado de no trabajado.</p><br>
 <p><b>Git status</b>: Lista un estado actual del repositorio con lista de archivos modificados o agregados.</p><br>
