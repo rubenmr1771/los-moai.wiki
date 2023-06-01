@@ -1,5 +1,5 @@
 
-<h1><center>Comandos de Git</center></h1>
+<h1><center>Comandos Git</center></h1>
 <p><b>Git init</b>: Iniciamos GIT en la carpeta donde está el proyecto.</p><br>
 <p><b>Git clone (URL)</b>: Clonamos el repositorio de GITHUB.</p><br>
 <p><b>Git add .</b>: Añadimos todos los archivos para el commit.</p><br>
@@ -31,23 +31,6 @@
 <p><b>Git branch -D</b>: Elimina el branch sin preguntar.</p><br>
 <p><b>Git tag</b>: Muestar una lista de todos los tag.</p><br>
 <p><b>Git tag -a (versión) -m "nombre de la versión"</b>: Crea un nuevo tag.</p><br>
-<h2><center>Comando rebase</center></h2>
-<p>Con el comando rebase se puede cambiar facilmente una serie de confirmaciones, modificando el historial de tu repositorio.<br>
-Editar mensajes de confirmación previos.<br>
-Combinar varias confirmaciones en una.<br>
-Eliminar o revertir confirmaciones que ya no son necesarias.
-
-<p><b>Git rebase (nombre de la rama)</b>: Une el branch actual con el master, esto no se puede ver como un merge.</p><br>
-<p><b>Git rebase pick</b>: Indica que el commit o confirmación del cambio se ha incluido.</p><br>
-<p><b>Git rebase reword</b>: Después de su uso, la reorganización se detiene y permite modificar el mensaje del commit.</p><br>
-<p><b>Git rebase edit</b>: Permite modificar el commi, agregar o eliminar información de éste.</p><br>
-<p><b>Git rebase squash</b>: Permite combinar uno o más commits en uno solo</p><br>
-<p><b>Git rebase fixup</b>: Similar al comando squash a diferencia de que el commit que se va a fusionar tiene descartado el mensaje.</p><br>
-<p><b>Git rebase exec</b>: Ejecuta los comandos de shell contra un commit.</p><br>
-<p><b>Git rebase --continue</b>: Cuando resolvemos los conflictos "--continue" contiúa la secuencia del rebase donde se pausó.</p><br>
-<p><b>Git rebase --skip</b>: Omite el conflicto y sigue su camino.</p><br>
-<p><b>Git rebase --abort</b>: Devuelve todo al principio del rebase.</p><br>
-<h2><center>Comandos Git</center></h2>
 <p><b>Git checkout -b (nombre de la rama)</b>: Crear la rama y moverse a ella al mismo tiempo.</p><br>
 <p><b>Git checkout --(file)</b>: Quita del HEAD un archivo y le pone el estado de no trabajado.</p><br>
 <p><b>Git status</b>: Lista un estado actual del repositorio con lista de archivos modificados o agregados.</p><br>
@@ -81,6 +64,21 @@ Eliminar o revertir confirmaciones que ya no son necesarias.
 <p><b>Git tag -d (nombre del tag)</b>: Borrar el tag.</p><br>
 <p><b>Git tag -a (nombre del tag) (número del hash) -m "mensaje del commit"</b>: Ponerle un tag a un commit anterior.</p><br>
 <p><b>Git show (nombre del tag)</b>: Para ver más información de un "tag" específico.</p><br>
+<h2><center>Comando rebase</center></h2>
+<p>Con el comando rebase se puede cambiar facilmente una serie de confirmaciones, modificando el historial de tu repositorio.<br>
+Editar mensajes de confirmación previos.<br>
+Combinar varias confirmaciones en una.<br>
+Eliminar o revertir confirmaciones que ya no son necesarias.
+<p><b>Git rebase (nombre de la rama)</b>: Une el branch actual con el master, esto no se puede ver como un merge.</p><br>
+<p><b>Git rebase pick</b>: Indica que el commit o confirmación del cambio se ha incluido.</p><br>
+<p><b>Git rebase reword</b>: Después de su uso, la reorganización se detiene y permite modificar el mensaje del commit.</p><br>
+<p><b>Git rebase edit</b>: Permite modificar el commi, agregar o eliminar información de éste.</p><br>
+<p><b>Git rebase squash</b>: Permite combinar uno o más commits en uno solo</p><br>
+<p><b>Git rebase fixup</b>: Similar al comando squash a diferencia de que el commit que se va a fusionar tiene descartado el mensaje.</p><br>
+<p><b>Git rebase exec</b>: Ejecuta los comandos de shell contra un commit.</p><br>
+<p><b>Git rebase --continue</b>: Cuando resolvemos los conflictos "--continue" contiúa la secuencia del rebase donde se pausó.</p><br>
+<p><b>Git rebase --skip</b>: Omite el conflicto y sigue su camino.</p><br>
+<p><b>Git rebase --abort</b>: Devuelve todo al principio del rebase.</p><br>
 <h2><center>Comando stash</center></h2>
 <p>El comando "stash" se puede usar sin necesidad de crear una rama o hacer un commit. Almacena temporalmente los cambios que hayas hecho en tu código y que no has hecho commit para que puedas trabajar en otra cosa.</p><br>
 <p><b>Git stash </b>: Guarda los cambios temporalmente en memoria cuando no quieres hacer un commit aun.</p><br>
