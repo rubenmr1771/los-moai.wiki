@@ -31,3 +31,19 @@
 <p><b>Git branch -D</b>: Elimina el branch sin preguntar.</p><br>
 <p><b>Git tag</b>: Muestar una lista de todos los tag.</p><br>
 <p><b>Git tag -a (versión) -m "nombre de la versión"</b>: Crea un nuevo tag.</p><br>
+<h2><center>Comando rebase</center></h2>
+<p>Con el comando rebase se puede cambiar facilmente una serie de confirmaciones, modificando el historial de tu repositorio.<br>
+Editar mensajes de confirmación previos.<br>
+Combinar varias confirmaciones en una.<br>
+Eliminar o revertir confirmaciones que ya no son necesarias.
+
+<p><b>Git rebase (nombre de la rama)</b>: Une el branch actual con el master, esto no se puede ver como un merge.</p><br>
+<p><b>Git rebase pick</b>: Indica que el commit o confirmación del cambio se ha incluido.</p><br>
+<p><b>Git rebase reword</b>: Después de su uso, la reorganización se detiene y permite modificar el mensaje del commit.</p><br>
+<p><b>Git rebase edit</b>: Permite modificar el commi, agregar o eliminar información de éste.</p><br>
+<p><b>Git rebase squash</b>: Permite combinar uno o más commits en uno solo</p><br>
+<p><b>Git rebase fixup</b>: Similar al comando squash a diferencia de que el commit que se va a fusionar tiene descartado el mensaje.</p><br>
+<p><b>Git rebase exec</b>: Ejecuta los comandos de shell contra un commit.</p><br>
+<p><b>Git rebase --continue</b>: Cuando resolvemos los conflictos "--continue" contiúa la secuencia del rebase donde se pausó.</p><br>
+<p><b>Git rebase --skip</b>: Omite el conflicto y sigue su camino.</p><br>
+<p><b>Git rebase --abort</b>: Devuelve todo al principio del rebase.</p><br>
